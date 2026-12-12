@@ -1,0 +1,12 @@
+{
+  "name": "prompt-maker",
+  "displayName": "Prompt Maker",
+  "version": "0.1.0",
+  "description": "Transforms vague or incomplete instructions into precise, structured, copy-ready prompts without executing the underlying task.",
+  "author": {
+    "name": "Mihir Tarasariya",
+    "email": "tarasariyamihir@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": ["prompt engineering", "prompt optimization", "productivity"]
+}
